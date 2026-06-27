@@ -1,0 +1,4 @@
+openai>=1.30.0
+python-dotenv>=1.0.0
+# 从 v2 开始才会用到（MCP 官方 Python SDK），先列出来方便一次装好
+mcp>=1.2.0
